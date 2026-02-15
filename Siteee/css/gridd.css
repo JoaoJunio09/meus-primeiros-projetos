@@ -1,0 +1,419 @@
+@import url(css/estilo.css);
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poetsen+One&family=Squada+One&family=Teko:wght@300..700&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*font-family: "Open Sans", sans-serif;
+font-family: "Merriweather", serif;
+font-family: "Kanit", sans-serif;
+font-family: "Bebas Neue", sans-serif;
+font-family: "Oswald", sans-serif;
+font-family: "Squada One", sans-serif;
+font-family: "Teko", sans-serif;
+font-family: "Poetsen One", sans-serif;
+font-family: "Poppins", sans-serif;
+*/
+
+body {
+	background: #fff;
+}
+
+@media(max-width:700px) {
+
+.div-button-ben {
+	display: flex;
+	justify-content: center;
+	margin-top: 150px;
+}
+
+.button-ben {
+	outline: none;
+	border: none;
+	border-radius: 5px;
+	background: green;
+	color: #fff;
+	font: normal 20px Arial;
+	width: 150px;
+	height: 45px;
+	transition: 1s all;
+}
+
+.button-ben:hover {
+	background: darkgreen;
+}
+
+.categoria {
+	display: flex;
+	justify-content: center;
+}
+
+.h1-categoria {
+	margin-top: 20px;
+	font-family: "Bebas Neue", sans-serif;
+	font-size: 35px;
+	border-bottom: 3px solid darkslateblue;
+}
+
+.style-oferta {
+	background: #fba919;
+	color: whitesmoke;
+	position: absolute;
+	border-radius: 10px;
+	width: 150px;
+	height: 50px;
+	left: 50%;
+	transform: translate(-50%);
+	bottom: 160px;
+	box-shadow: 1px 1px 10px white;
+	transition: 1s all;
+	cursor: pointer;
+}
+
+.style-oferta:hover {
+	background: #fff;
+	box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.2);
+}
+
+.style-oferta a {
+	color: #fff;
+	transition: 1s all;
+}
+
+.style-oferta a:hover {
+	color: #fba919;
+}
+
+.h1-style-oferta {
+	font: normal 20pt Arial;
+	text-align: center;	
+	line-height: 50px;
+}
+
+.container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 10px auto;
+}
+
+.card {
+	 display: flex;
+    justify-content: center;
+    margin: 10px auto;
+    width: 465px;
+    height: 100vh;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0px 35px 80px rgba(0, 0, 0, 0.15);
+}
+
+.card .img-box {
+	display: flex;
+	justify-content: center;
+}
+
+.img-card {
+	width: 310px;
+	height: 250px;
+}
+
+.card .content {
+	margin-bottom: 30px;
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+}
+
+.content h2 {
+	font-size: 50px;
+	padding: 5px 5px;
+}
+
+.content p {
+	font-size: 20px;
+	padding: 5px 5px;
+}
+
+.card .read-more {
+   background: linear-gradient(90deg, #3730a3, #7e22ce);
+   padding: 14px;
+   font-size: 20px;
+   color: #fff;
+   text-decoration: none;
+   border-radius: 8px;
+   height: 60px;
+   width: 85%;
+   margin: 20px auto;
+}
+
+.img-box-logos {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}
+
+.img-plano {
+	height: 65px;
+	height: 65px;
+	border-radius: 10px;
+	box-shadow: 1px 0px 15px rgba(0, 0, 0, 0.2);
+}
+
+.box-div-img-btn img {
+	box-shadow: 1px 1px 10px black;
+	z-index: -1000;
+	position: relative;
+}
+
+.box-div-img-btn {
+	
+}
+
+.box-div-img-btn button{
+	display: none;
+}
+
+.container-2 {
+	gap: 10px;
+	padding: 15px 10px;
+	background: white;
+	border-radius: 10px;
+	height: 200px;
+	width: 95%;
+	margin: 30px auto;
+	box-shadow: 0px 10px 80px rgba(0, 0, 0, 0.15);
+}
+
+.content-container-2 {
+	display: none;
+}
+
+}
+
+@media(min-width:1280px) {
+
+.categoria {
+	display: flex;
+	justify-content: center;
+}
+
+.h1-categoria {
+	margin-top: 20px;
+	font-family: "Bebas Neue", sans-serif;
+	font-size: 35px;
+	border-bottom: 3px solid darkslateblue;
+}
+
+.style-oferta {
+	background: #fba919;
+	color: whitesmoke;
+	position: absolute;
+	border-radius: 10px;
+	width: 150px;
+	height: 50px;
+	left: 50%;
+	transform: translate(-50%);
+	bottom: 160px;
+	box-shadow: 1px 1px 10px white;
+	transition: 1s all;
+	cursor: pointer;
+}
+
+.style-oferta:hover {
+	background: #fff;
+	box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.2);
+}
+
+.style-oferta a {
+	color: #fff;
+	transition: 1s all;
+}
+
+.style-oferta a:hover {
+	color: #fba919;
+}
+
+.h1-style-oferta {
+	font: normal 20pt Arial;
+	text-align: center;	
+	line-height: 50px;
+}
+
+.container {
+	display: flex;
+	justify-content: space-evenly;
+	margin: 60px auto;
+}
+
+.card {
+	display: flex;
+    justify-content: center;
+    width: 350px;
+    height: 270px;
+    position: relative;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0px 35px 80px rgba(0, 0, 0, 0.15);
+    transition: 0.5s;
+}
+
+.card:hover {
+	height: 470px;
+}
+
+.card .img-box {
+	position: absolute;
+	width: 250px;
+	height: auto;
+	top: 0;
+	left: 50px;
+	transition: 0.5s;
+}
+
+.card:hover .img-box {
+	top: -100px;
+	scale: 0.75;
+}
+
+.card .img-box img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.card .content {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	position: absolute;
+	top: 180px;
+	width: 100%;
+	padding: 0 px 30px;
+	text-align: center;
+	height: 50px;
+	overflow: hidden;
+	transition: 0.5s;
+}
+
+.card:hover .content {
+	top: 80px;
+	height: 400px;
+}
+
+.card .read-more {
+   background: linear-gradient(90deg, #3730a3, #7e22ce);
+   padding: 12px;
+   color: #fff;
+   text-decoration: none;
+   border-radius: 8px;
+   width: 73%;
+   margin: 10px auto;
+}
+
+.img-box-logos {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}
+
+.img-plano {
+	height: 55px;
+	height: 55px;
+	border-radius: 10px;
+	box-shadow: 1px 0px 15px rgba(0, 0, 0, 0.2);
+}
+
+.box-div-img-btn img {
+	box-shadow: 1px 1px 10px black;
+	z-index: -1000;
+	position: relative;
+}
+
+.box-div-img-btn {
+	position: relative;
+}
+
+.box-div-img-btn button{
+	background: linear-gradient(90deg, #FFA500, #FF8C00);
+	width: 630px;
+	height: 60px;
+	border: none;
+	position: absolute;
+	top: 415px;
+	left: 120px;
+	transition: 1s all;
+}
+
+.box-div-img-btn button:hover{
+	background: linear-gradient(90deg, #FFD700, #fba919);
+}
+
+.box-div-img-btn a {
+	color: #fff;
+	font-size: 30px;
+	font-family: "Bebas Neue", sans-serif;
+	letter-spacing: 1px;
+}
+
+.container-2 {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 150px;
+	background: white;
+	border-radius: 10px;
+	height: 380px;
+	width: 99%;
+	margin: 80px auto;
+	box-shadow: 0px 10px 100px rgba(0, 0, 0, 0.15);
+	transition: 0.3s all;
+}
+
+.container-2:hover {
+	border: 3px solid dodgerblue;
+}
+
+.content-container-2 {
+	display: flex;
+	justify-content: center;
+	gap: 70px;
+}
+
+
+.div-icon img {
+	height: 120px;
+	width: 130px;
+	object-fit: cover;
+	margin: 0 auto;
+}
+
+.div-icon h1 {
+	margin-top: 20px;
+	font-family: "Poppins", sans-serif;
+}
+
+.div-icon a {
+	color: #fff;
+}
+
+.button {
+	display: flex;
+	justify-content: center;
+}
+
+.div-icon button {
+	border-radius: 5px;
+	margin-top: 5px;
+	background: green;
+	height: 45px;
+	width: 200px;
+	border: none;
+	font-family: "Merriweather", serif;
+	font-size: 18px;
+	transition: 0.7s;
+}
+
+.div-icon button:hover {
+	background: #836FFF;
+}
+}

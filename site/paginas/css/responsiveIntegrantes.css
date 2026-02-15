@@ -1,0 +1,39 @@
+@media(min-width:150px) {
+
+    /*por equanto nada para estilizar aqui*/
+
+}
+
+@media(min-width:600px) {
+
+    .title-bem-vindo {
+        padding: 10px;
+        font-size: 2.5rem;
+    }
+
+    .form-group {
+        flex-direction: row;
+    }
+
+}
+
+@media(min-width:1000px) {
+
+    main {
+        padding: 20px 200px;
+    }
+
+    .person-div {
+        flex-direction: row;
+        height: 220px;
+    }
+
+    .person-div h2 {
+        font-size: 1.5rem;
+    }
+
+    .img-person {
+        width: 200px;
+    }
+
+}

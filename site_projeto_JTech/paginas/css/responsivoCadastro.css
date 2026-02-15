@@ -1,0 +1,122 @@
+@media(min-width:300px) {
+    .img {
+        display: none;
+    }
+
+    .container {
+        height: 740px;
+        width: 95%;
+    }
+
+    .text-cadastro {
+        font-size: .9rem;
+    }
+
+    label {
+        font-size: 1.1rem;
+    }
+
+    input {
+        padding: 6px 0px;
+        font-size: .9rem;
+    }
+
+    .box-form button {
+        height: 45px;
+    }
+}
+
+@media(min-width:440px) {
+    .box-form {
+        padding: 10px;
+    }
+
+    .container {
+        height: 600px;
+    }
+
+    .form {
+        padding: 0;
+    }
+
+    .form-group-flex {
+        display: flex;
+        gap: 5px;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .group-email input {
+        width: 100%;
+    }
+}
+
+@media(min-width:800px) {
+    .box-form {
+        padding: 30px;
+    }
+}
+
+@media(min-width:1200px) {
+    .container {
+        position: relative;
+        display: flex;
+        background-color: #fff;
+        height: 640px;
+    }
+
+    .img {
+        display: initial;
+        width: 50%;
+        background-image: url("../img/banner-cadastro.jpg");
+        border-radius: 20px;
+    }    
+
+    .box-form {
+        z-index: 10;
+        width: 60%;
+    }
+
+}
+
+@media(min-width:1400px) {
+    .container {
+        width: 75%;
+        height: 690px;
+    }
+
+    .box-form h2 {
+        font-size: 2.1rem;
+    }
+
+    label {
+        font-size: 1.3rem;
+    }
+
+    input {
+        padding: 9px 0;
+        font-size: 1.1rem;
+    }
+
+    .box-form button {
+        height: 50px;
+    }
+
+}
+
+@media(min-width:1550px) {
+    .container {
+        width: 65%;
+    }
+
+    .text-cadastro {
+        font-size: 1.2rem;
+    }
+}

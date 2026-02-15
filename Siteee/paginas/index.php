@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1">
+	<meta name="keywords" content="curso de programação web, curso de programador web, programação web">
+	<meta name="description" content="Aprenda programação web com o professor Hugo Vasconcelos">
+	<link rel="shortcut icon" type="image/x-icon" href="imagens/escola.png" />
+
+	<!-- Este código abaixo é para importar a classe de icones -->
+	<link href="https://file.myfontastic.com/mhSBD4FxMhWWkou6Gm7T2V/icons.css" rel="stylesheet">
+
+
+
+	<link href="css/estilo.css" rel="stylesheet" type="text/css" />
+
+	<title>HT - Cursos</title>
+</head>
+<body>
+
+	<header class="header">
+		<div class="conteudo">
+ 			<h1 class="logo">H.T - Cursos</h1>
+ 			<span class="icon-menu" id="btn-menu"></span>
+ 			
+
+ 			<nav class="nav" id="nav">
+ 				<ul class="menu">
+ 					<li class="menu_item"><a href="index.php" class="menu_link select">Início</a></li>
+ 					<li class="menu_item"> <a href="cursos.php" class="menu_link">Cursos</a></li>
+ 					<li class="menu_item"> <a href="usuarios.php" class="menu_link">Usuários</a></li>
+ 					<li class="menu_item"> <a href="contatos.php" class="menu_link">Contatos</a></li>
+ 				</ul>
+
+ 			</nav>
+		</div>
+
+	</header>
+
+	<div class="banner">
+		<img src="imagens/banner.jpg" alt="Banner">
+		<div class="conteudo">
+			<h2 class="banner_titulo">A Melhor Escola de Cursos</h2>
+			<p class="banner_txt">Estudo a distância de forma fácil e prática!</p>
+		</div>
+	</div>
+
+
+	<main class="main">
+		<div class="conteudo">
+			<section class="info">
+				<article class="info_coluna">
+					<img src="imagens/php.jpg" alt="Artigo 1" class="info_img" />
+					<h2 class="info_titulo">Curso de PHP 7</h2>
+					<p class="info_txt">Este é o curso novo de PHP 7 em MVC, aprenda tudo sobre essa linguagem para desenvolvimento web!! </p>
+				</article>
+
+				<article class="info_coluna">
+					<img src="imagens/asp.jpg" alt="Artigo 1" class="info_img">
+					<h2 class="info_titulo">Curso de ASP NET MVC</h2>
+					<p class="info_txt">Este é o curso novo de Asp net mvc, temos uma sequência com 14 cursos completos nessa área!!</p>
+				</article>
+
+				<article class="info_coluna">
+					<img src="imagens/web.jpg" alt="Artigo 1" class="info_img">
+					<h2 class="info_titulo">Programação WEB</h2>
+					<p class="info_txt">Este é o curso novo de programação web, aprenda tudo sobre html, css, php e muito mais!!</p>
+				</article>
+			</section>
+
+			<section class="cursos">
+				<h2 class="section_titulo">Categorias de Cursos</h2>
+				<div class="cursos_coluna">
+					<img src="imagens/catweb.jpg" class="cursos_img">
+					<div class="cursos_descricao">
+						<h2 class="cursos_titulo">WEB Design</h2>
+						<div class="cursos_txt">
+							Na categoria de web design e programação web você aprende a crair sites e sistemas web, são mais de 60 cursos nessa área!!
+						</div>
+					</div>
+				</div>
+
+
+				<div class="cursos_coluna">
+					<img src="imagens/catjogos.jpg" class="cursos_img">
+					<div class="cursos_descricao">
+						<h2 class="cursos_titulo">Programação de Jogos</h2>
+						<div class="cursos_txt">
+							Na categoria de programação de jogos você aprenderá a desenvolver jogos 3d e 2d em várias plataformas!!
+						</div>
+					</div>
+				</div>
+
+
+				<div class="cursos_coluna">
+					<img src="imagens/catapp.jpg" class="cursos_img">
+					<div class="cursos_descricao">
+						<h2 class="cursos_titulo">Aplicativos Mobile</h2>
+						<div class="cursos_txt">
+							Na categoria de Aplicativos Mobile trabalhamos com o xamarin e o android studio para aplicativos!!
+						</div>
+					</div>
+				</div>
+
+
+				<div class="cursos_coluna">
+					<img src="imagens/catredes.jpg" class="cursos_img">
+					<div class="cursos_descricao">
+						<h2 class="cursos_titulo">Redes e Servidores</h2>
+						<div class="cursos_txt">
+							Na categoria de Redes você aprenderá a trabalhar com servidores e gestão de redes!!
+						</div>
+					</div>
+				</div>
+
+
+			</section>
+
+
+		</div>
+
+	</main>
+
+	
+
+<?php
+include "footer.php";
+?>
+
+	
+
+
+</body>
+</html>
+
+
+<script type="text/javascript" src="js/menu.js"></script>

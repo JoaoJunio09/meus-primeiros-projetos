@@ -1,0 +1,120 @@
+@media(min-width:300px) {
+
+    .title-beneficios h1 {
+        text-align: start;
+        margin: 20px 5px;
+        font-size: 1.5rem;
+    }
+
+    .div-beneficios {
+        padding: 20px;
+    }
+
+    .div-beneficios li {
+        font-size: .8.50rem;
+        margin: 10px;
+    }
+
+    .banner-pessoa {
+        width: 200px;
+        right: -50px;
+    }
+
+    .section-beneficios {
+        height: auto;
+    }
+
+}
+
+@media(min-width:360px){
+
+    .banner-pessoa {
+        width: 250px;
+        right: -70px;
+        bottom: -30px;
+    }
+
+}
+
+@media(min-width:400px) {
+
+    .banner-pessoa {
+        right: -30px;
+        bottom: -30px;
+    }
+
+}
+
+@media(min-width:600px) {
+
+    .div-beneficios li {
+        font-size: 1.1rem;
+    }
+
+    .banner-pessoa {
+        bottom: -30px;
+    }
+
+}
+
+@media(min-width:800px) {
+
+    .div-beneficios li {
+        margin: 10px;
+    }
+
+    .banner-pessoa {
+        width: 300px;
+        right: 30px;
+        bottom: -40px;
+    }
+
+}
+
+@media(min-width:1200px) {
+
+    .title-beneficios h1 {
+        font-size: 2.6rem;
+        text-align: center;     
+    }
+
+    .div-beneficios {
+        padding: 100px;
+    }
+
+    .div-beneficios li {
+        font-size: 1.6rem;
+        padding: 15px;
+        margin: auto;
+    }
+
+    .banner-pessoa {
+        width: 660px;
+        right: -30px;
+        bottom: -70px;
+    }
+
+    .section-beneficios {
+        height: 100vh;
+    }
+
+}
+
+@media(min-width:1550px) {
+
+    .title-beneficios h1 {
+        font-size: 3rem;
+        margin-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .div-beneficios li {
+        font-size: 1.8rem;
+    }
+
+    .banner-pessoa {
+        width: 800px;
+        bottom: -90px;
+    }
+
+}

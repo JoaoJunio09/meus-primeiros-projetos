@@ -1,0 +1,590 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Monoton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/*
+font-family: "Poppins", sans-serif;
+*/
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0 auto;
+    background: linear-gradient(180deg, #181818, #272626);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.header {
+    height: 80px;
+    background-color: #fff;
+}
+
+.header .conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.conteudo {
+    width: 99%;
+    margin: auto;
+}
+
+.title-header {
+    font-style: initial;
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.menu {
+    list-style: none;
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu-link {
+    color: #000000;
+    position: relative;
+    padding: 27px 0;
+}
+
+.menu-link::after {
+    content: " ";
+    position: absolute;
+    height: 3px;
+    width: 0%;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(103, 0, 194);
+    transition: .35s ease-in-out;
+}
+
+.menu-link:hover::after {
+    width: 100%;
+}
+
+.icon-menu {
+    font-size: 55px;
+    cursor: pointer;
+    margin-top: -2px;
+}
+
+.nav {
+    position: absolute;
+    background-color: #ffffff;
+    left: 0%;
+    top: 80px;
+    width: 100%;
+    height: 350px;
+    transition: .4s ease-in-out;
+    z-index: 1000;
+    opacity: 0;
+}
+
+.nav h2 {
+    color: #000000;
+    padding: 20px;
+    border-bottom: 1px solid #fff;
+    font-weight: initial;
+    border-bottom: 2px solid #000;
+}
+
+.nav p {
+    color: #000000;
+    font-size: .8rem;
+    position: absolute;
+    bottom: 4px;
+    left: 4px;
+    display: none;
+}
+
+.mostrar {
+    opacity: 1;
+}
+
+/* BANNER: */
+
+.container-banner {
+    position: relative;
+}
+
+.container-banner img {
+    width: 100%;
+}
+
+.text {
+    position: absolute;
+    top: 15%;
+    left: 2%;
+    width: 290px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.text h2 {
+    color: #fff;
+    font-weight: initial;   
+    font-family: "Fira Sans", sans-serif;
+}
+
+.text p {
+    color: #fff;
+    text-align: justify;
+    padding: 2px;
+    font-size: .9rem;
+    opacity: .9;
+}
+
+.text button {
+    height: 35px;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    width: 60%;
+    transition: .5s all;
+    border: 1px solid #fff;
+    background-color: transparent;
+    color: rgb(255, 57, 156);
+    box-shadow: 3px 3px 5px #fff;
+}
+
+/* MAIN */
+
+@keyframes animacao-title-beneficios {
+    from { filter: drop-shadow(2px 2px 10px #6d04dd); }
+    to { filter: drop-shadow(5px 10px 30px #dce0e4); }
+}
+
+.title-beneficios h1 {
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: linear-gradient(20deg, #b064ef, #b00bde);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    filter: drop-shadow(2px 2px 10px #9000ff);
+    margin-bottom: 30px;
+    animation-name: animacao-title-beneficios;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+.section-beneficios {
+    margin: 0 auto;
+    width: 100%;
+    background: linear-gradient(50deg, #2e2e2e, #171717);
+    overflow: hidden;
+    position: relative;
+}
+
+.banner-pessoa {
+    position: absolute;
+}
+
+.div-beneficios {
+    position: relative;
+}
+
+.div-beneficios li {
+    color: #ffffff;
+}
+
+.banner-beneficios {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    background-image: url("../img/bannerProg.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: .3;
+    filter: blur(10px);
+}
+
+
+.section-propostas {
+    height: auto;
+    padding: 40px;
+    display: grid;
+    place-items: center;
+    background-color: rgb(43, 41, 41);
+}
+
+.column-wrap {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.box-propostas {
+    background: linear-gradient(20deg, #2e0d59, #9900ff);
+    height: 300px; 
+    max-height: auto;
+    width: 100%;
+    transition: .5s all;
+    box-shadow: 0px 0px 80px rgba(255, 255, 255, 0.135);
+    padding: 10px;
+    position: relative;
+}
+
+.box-propostas:hover {
+    transform: scale(1.05);
+}
+
+.icon-propostas {
+    width: 85px;
+    margin: 10px auto;
+    position: absolute;
+    top: 10px;
+    right: 35px;
+}
+
+.box-title {
+    width: 100%;
+    padding: 50px;
+    margin-top: -50px;
+    text-align: center;
+}
+
+.title-propostas {
+    font-size: 2.5rem;
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+}
+
+.box-propostas h2, .box-propostas p {
+    color: #fff;
+}
+
+.box-propostas h2 {
+    font-family: "Lora", serif;
+    font-size: 1.8rem;
+    padding: 0px 3px 0px 20px;
+    text-align: start;
+    margin-top: 30px;
+    color: #ffffff;   
+}
+
+.box-propostas p {
+    padding: 20px;
+    text-align: justify;
+    font-size: 1.02rem;
+    opacity: .8;
+    position: absolute;
+    bottom: 30px;
+}
+
+.section-mercado-de-trabalho {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.banner-celular {
+    border-radius: 50%;
+    background-image: url("../img/bannerWeb.png");
+    background-size: cover;
+    background-position: -40px 0;
+    opacity: .5;
+    filter: blur(.5px);
+    height: 180px;
+    width: 180px;
+    margin: 20px;
+}
+
+.title-mercado {
+    color: rgb(255, 123, 0);
+    font-family: "Poppins", sans-serif;
+    font-size: 2rem;
+    position: absolute;
+    z-index: 1;
+    top: 100px;
+    left: 100px;
+    margin: 20px;
+}
+
+.box-mercado {
+    background-color: rgb(234, 231, 237);
+    height: 600px;
+    width: 450px;
+    position: absolute;
+    right: 0;
+    top: 0;
+    margin: 50px;
+    border-radius: 4px;
+    box-shadow: 12px 12px 1px rgb(255, 123, 0);
+}
+
+.title-box-mercado {
+    padding: 30px 20px 0;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+}
+
+.box-mercado ul {
+    padding: 50px;
+}
+
+.box-mercado ul li {
+    padding: 10px;
+    font-size: 1.5rem;
+}
+
+.box-text-mercado {
+    padding: 20px;
+    margin: 70px;
+    width: 900px;
+    border-top: 2px solid rgb(227, 106, 0);
+}
+
+.box-text-mercado p {
+    color: #fff;
+    font-size: 1.3rem;
+    text-align: start;
+    opacity: .8;
+}
+
+.section-cursos {
+    background-color: rgb(43, 41, 41);
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+}
+
+.img-fundo {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: .1;
+    filter: blur(3px);
+}
+
+.img-cursos {
+    width: 700px;
+    position: absolute;
+    right: 0;
+    top: -30px;
+    z-index: 10;
+}
+
+.title-cursos {
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    padding: 50px;
+    font-size: 2.5rem;
+    background-image: linear-gradient(20deg, #b399f9, #712ba3);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    z-index: 10;
+}
+
+.content-p-cursos {
+    margin: 30px;
+    padding: 30px;
+    width: 700px;
+    z-index: 10;
+}
+
+.content-p-cursos p {
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.title-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.title-div h2 {
+    color: #fff;
+    font-size: 4rem;
+    margin-left: 400px;
+}
+
+.img-cursos-ofertados {
+    width: 750px;
+    top: -115px;
+    left: 300px;
+    position: absolute;
+}
+
+.section-cursos-ofertados {
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.center-cursos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 55px;
+}
+
+.curso-purple {
+    background-color: rgb(116, 18, 177);
+}
+
+.curso-orange {
+    background-color: rgb(171, 30, 17);
+}
+
+.article-curso {
+    height: 440px;
+    width: 100%;
+    box-shadow: 5px 5px 1px #ffffffba;
+    border-radius: 4px;
+    padding: 20px;
+    position: relative;
+    transition: .5s ease-in-out;
+}
+
+.article-curso:hover {
+    box-shadow: none;
+}
+
+.article-curso img {
+    width: 70px;
+    border-radius: 50%;
+    background-color: #ffffff20;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.article-curso h2 {
+    font-family: "Poppins", sans-serif;
+    color: #e1dae5;
+    font-size: 1.6rem;
+    padding: 20px;
+}
+
+.box-content-curso {
+    padding: 20px;
+    color: #ffffff;
+    opacity: .8;
+    text-align: justify;
+    font-size: 1.01rem;
+}
+
+.box-planos-curso {
+    display: flex;
+    justify-content: center;
+    padding-right: 10px;
+}
+
+.box-planos-curso h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 2rem;
+    color: #0aec02;
+}
+
+.box-planos-curso .span-decimal {
+    font-size: 1rem;
+    position: absolute;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.box-planos-curso .span-por {
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+}
+
+.center-button {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    width: 90%;
+    left: 50%;
+    bottom: 50px;
+    transform: translate(-50%);
+}
+
+.article-curso button {
+    all: unset;
+    height: 40px;
+    width: 90%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;    
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 1.05rem;
+
+    transition: .4s all;
+}
+
+.article-curso button a {
+    color: #000;
+}
+
+.article-curso button:hover a {
+    color: #fff;
+}
+
+.article-curso button:hover {
+    background-color: rgb(174, 0, 248);
+}
+
+.footer {
+    height: 100px;
+    background-color: #000000;
+    padding: 5px;
+    position: relative;
+    flex-wrap: wrap;
+}
+
+.footer-copy {
+    position: absolute;
+    bottom: 23px;
+    left: 50px;
+}
+
+.footer-copy h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #d6d6d6;
+    margin-bottom: 10px;
+}
+
+.icon-social {
+    width: 22px;
+    cursor: pointer;
+}
+
+.icon-social-div {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-desenvolvido {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    color: #d6d6d6;
+    font-size: .9rem;
+}

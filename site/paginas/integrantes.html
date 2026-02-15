@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/estiloIntegrantes.css">
+    <link rel="stylesheet" href="css/responsiveIntegrantes.css">
+
+    <link rel="shortcut icon" href="img/logo1.png">
+
+    <title>Lic Psicologia | Integrantes</title>
+</head>
+<body>
+
+    <section class="fundo"></section>
+
+    <h1 class="title-bem-vindo">Olá, confira os Integrantes:</h1>
+
+    <div class="header-navigation">
+        <div class="header-navigation-center">
+            <i class="bi bi-house"><a href="../index.html">Inicio</a></i>
+            <img src="img/icon/seta-para-a-direita.png" alt="" class="proximo-icon icon">
+            <i class="bi"><a href="integrantes.html">Integrantes</a></i>
+            <img src="img/icon/voltar.png" alt="" class="voltar-icon icon">
+            <i class="bi"><a href="../index.html">Voltar</a></i>
+        </div>
+    </div>
+
+    <main>
+        <section class="section-integrantes">
+            <div class="person-div person-1">
+                <img src="img/cecilia.png" alt="" class="img-person">
+                <h2>Ana Cecília</h2> -
+                <p>1º Infonet</p>
+            </div>
+            <div class="person-div person-2">
+                <img src="img/raphael.png" alt="" class="img-person">
+                <h2>Raphael</h2> -
+                <p>1º Infonet</p>
+            </div>
+            <div class="person-div person-1" id="marc">
+                <img src="img/marcela.png" alt="" class="img-person">
+                <h2>Marcela</h2> -
+                <p>1º Infonet</p>
+            </div>
+            <div class="person-div person-2">
+                <img src="img/joaojunio.png" alt="" class="img-person">
+                <h2>João Junio</h2> -
+                <p>1º Infonet</p>
+            </div>
+            <div class="person-div person-1">
+                <img src="img/kenay.png" alt="" class="img-person">
+                <h2>Kenay</h2> -
+                <p>1º Infonet</p>
+            </div>
+            <div class="person-div person-2">
+                <img src="img/lili.png" alt="" class="img-person">
+                <h2>Lincon</h2> -
+                <p>1º Infonet</p>
+            </div>
+        </section>
+
+        <section class="section-pesquisa">
+            <h1>Responda a nossa pesquisa:</h1>
+            <div class="box-form">
+                <form action="pesquisa.php" class="form" method="POST">
+                    <div class="form-group">
+                        <label for="serie">Selecione a sua série:</label>
+                        <select name="serie" id="serie">
+                        <option value="invalido">Selecione</option>
+                            <option value="1º Administração" name="serie">1º Adiministração</option>
+                            <option value="2º Administração" name="serie">2º Adiministração</option>
+                            <option value="3º Administração" name="serie">3º Adiministração</option>
+                            <option value="1º Informatica" name="serie">1º Informática</option>
+                            <option value="2º Informatica" name="serie">2º Informática</option>
+                            <option value="3º Informatica" name="serie">3º Informática</option>
+                        </select>    
+                    </div>
+                    <div class="form-group">
+                        <label for="avaliacao">Deixe sua avaliação:</label>
+                        <select name="avaliacao" id="avaliacao">
+                            <option value="invalido">Selecione</option>
+                            <option value="1 estrela" name="avaliacao">1 Estrela</option>
+                            <option value="2 estrelas" name="avaliacao">2 Estrelas</option>
+                            <option value="3 estrelas" name="avaliacao">3 Estrelas</option>
+                            <option value="4 estrelas" name="avaliacao">4 Estrelas</option>
+                            <option value="5 estrelas" name="avaliacao">5 Estrelas</option>
+                        </select>   
+                    </div>
+
+                    <button name="btn-enviar">Enviar</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Direitos reservados - 1º Informática para Internet. Etec Frei Arnaldo Maria de Itaporanga.</p>
+        <br>
+        <p>Desenvolvido por João Junio.</p>
+        <br>
+        <p>Kenay, Ana Cecília, Marcela, Raphael, Lincon</p>
+    </footer>
+
+</body>
+</html>

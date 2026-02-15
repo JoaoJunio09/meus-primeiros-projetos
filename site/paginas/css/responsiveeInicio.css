@@ -1,0 +1,500 @@
+@media(min-width:150px) {
+
+    .logo-png {
+        display: none;
+    }
+
+    .title-header {
+        font-size: 1.7rem;
+        margin-top: 15px;
+    }
+
+    .icon-menu {
+        font-size: 40px;
+        margin-top: 7px;
+    }
+
+    .title-vicios {
+        padding: 20px;
+        font-size: 1.7rem;
+    }
+
+    .section-vicios {
+        padding-bottom: 40px;
+    }
+
+    .vicios-img {
+        position: relative;
+        display: none;
+    }
+
+    .title-div-pos1-header {
+        padding: 0 10px;
+    }
+
+    .pos1-header, .pos2-header {
+        padding: 5px;
+    }
+
+    .p-style-pos1-header {
+        font-size: .9rem;
+    }
+
+    .pos1-header h1 {
+        padding-bottom: 0;
+        font-size: 2.8rem;
+    }
+
+    .pos2-header h1 {
+        padding: 2px 0;
+        font-size: 3.5rem;
+    }
+
+    .text-content-pos1-header {
+        text-align: start;
+        font-size: .8rem;
+        width: 60%;
+        padding: 20px 3px;
+    }
+
+    .celular-gif {
+        width: 90px;
+        top: 36%;
+        right: 5px;
+    }
+
+    .box-vicios {
+        width: 90%;
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .text-box-vicios {
+        padding: 10px 20px;
+    }
+
+    .div-button button {
+        width: 200px;
+        margin-top: 20px;
+    }
+
+    .div-saiba-mais-1 , .div-saiba-mais-2 {
+        width: 98%;
+    }
+
+    .header-modal {
+        padding: 2px;
+    }
+
+    .header-modal img {
+        width: 40px;
+        position: absolute;
+        right: 2px;
+        top: 2px;
+    }
+
+    .body-modal {
+        margin-top: 15px;
+        padding: 0px;
+    }
+
+    .section-principal {
+        padding: 15px 0;
+    }
+
+    .container-principal-1 {
+        width: 90%;
+    }
+
+    .container-principal-2 {
+        width: 90%;
+    }
+
+    .container-principal-1 ,  
+    .container-principal-2 {
+        height: auto;
+    }
+
+    .gif-celular {
+        margin: 0px auto;
+        width: 300px;
+    }
+
+}
+
+@media(min-width:300px) {
+
+    .title-header {
+        font-size: 1.8rem;
+        margin-top: 15px;
+    }
+
+    .icon-menu {
+        font-size: 50px;
+        margin-top: 2.5px;
+    }
+
+    .title-vicios {
+        font-size: 2rem;
+    }
+
+    .pos1-header h1 {
+        font-size: 4rem;
+    }
+
+    .pos2-header h1 {
+        padding: 5px;
+    }
+
+    .text-content-pos1-header {
+        font-size: .9rem;
+    }
+
+    .celular-gif {
+        top: 35%;
+        width: 120px;
+    }
+
+    .text-content-pos2-header {
+        width: 90%;
+        font-size: 1.1rem;
+    }    
+
+}
+
+@media(min-width:350px) {
+
+    .title-vicios {
+        padding: 25px;
+        font-size: 2.1rem;
+    }
+
+    .text-content-pos1-header {
+        padding: 30px 10px;
+    }
+
+    .celular-gif {
+        width: 140px;
+    }
+
+    .pos2-header h1 {
+        font-size: 4.3rem;
+    }
+
+    .text-content-pos2-header {
+        font-size: 1.2rem;
+    }
+
+}
+
+@media(min-width:400px) {
+
+    .title-vicios {
+        padding: 35px;
+        font-size: 2.6rem;
+    }
+
+    .text-content-pos1-header {
+        width: 50%;
+    }
+
+    .celular-gif {
+        top: 30%;
+        right: 10px;
+        width: 170px;
+    }
+
+    .div-para-voce ul li a {
+        font-size: 1.2rem;
+    }
+
+    .div-para-voce ul {
+        padding: 50px;
+    }
+
+    .gif-celular {
+        width: 350px;
+    }
+
+}
+
+@media(min-width:450px) {
+    
+    .pos2-header h1 {
+        padding: 50px;
+        font-size: 4.5rem;
+    }
+
+    .container-principal-2 {
+        height: 90vh; 
+    }
+
+    .gif-celular {
+        width: 400px;
+    }
+
+}
+
+@media(min-width:600px){
+
+    .title-header {
+        margin-top: 10px;
+        font-size: 2.5rem;
+    }
+
+    .title-div-pos1-header {
+        padding: 0;
+    }
+    
+    .pos1-header {
+        padding: 40px;
+    }
+    
+    .p-style-pos1-header {
+        font-size: 1rem;
+    }
+    
+    .pos1-header h1 {
+        font-size: 4rem;
+        padding-top: 10px;
+    }
+    
+    .text-content-pos1-header {
+        text-align: justify;
+        width: 500px;
+        padding-top: 20px;
+        font-size: 1.1rem;
+    }
+    
+    .celular-gif {
+        width: 200px;
+        top: 45%;
+        right: 100px;
+    }
+
+    .pos2-header h1 {
+        padding: 100px 0;
+        font-size: 4rem;
+    }
+
+    .text-content-pos2-header {
+        padding: 20px;
+    }
+
+    .box-vicios {
+        width: 400px;
+        height: 220px;
+        padding-bottom: auto;
+    }
+
+    .div-saiba-mais-1 {
+        width: 600px;
+    }
+
+    .div-saiba-mais-2 {
+        width: 900px;
+    }
+
+    .section-principal {
+        padding: 30px;
+    }
+
+    .title-div-container-principal {
+        padding: 50px;
+    }
+
+    .title-container-principal {
+        font-size: 1.7rem;
+    }
+
+    .sub-title-container-principal {
+        font-size: 1rem;
+    }
+
+    .banner-opiniao-especialistas {
+        margin-top: 0;
+    }
+
+    .button-telefone-integrantes {
+        width: 400px;
+        padding: 15px;
+        margin: 0px 50px;
+        font-size: .9rem;
+    }
+
+    .gif-celular {
+        width: 400px;
+    }
+
+    .footer h1 {
+        font-size: 1.2rem;
+    }
+
+    .body-footer {
+        font-size: 1rem;
+    }
+} 
+
+@media(min-width:1000px) {
+
+    .header {
+        height: 90px;
+    }
+
+    .title-header {
+        margin-top: 15px;
+    }
+
+    .icon-menu {
+        display: none;
+    }
+
+    .icon-fechar-menu {
+        display: none;
+    }
+
+    .menu {
+        flex-direction: row;
+        padding: 30px 0;
+    }
+
+    .menu-link {
+        line-height: 35px;
+    }
+
+    .nav {
+        position: relative;
+        background-color: transparent;
+        top: auto;
+        left: auto;
+        width: auto;
+        height: auto;
+        transform: translate(0%);
+        border: none;
+        display: initial;
+    }   
+
+    .nav h2 {
+        display: none;
+    }
+
+    .header-nav {
+        display: none;
+    }
+
+    .title-vicios {
+        padding: 70px 130px;
+        font-size: 3rem;
+    }
+
+    .section-vicios {
+        padding-bottom: 130px;
+    }
+
+    .vicios-img {
+        position: absolute;
+        display: initial;
+    }
+
+    .pos1-header {
+        padding: 40px 80px;
+    }
+
+    .pos1-header h1 {
+        font-size: 6rem;
+    }
+
+    .celular-gif {
+        width: 400px;
+        right: 30px;
+        top: 37%;
+    }
+
+    .pos2-header h1 {
+        padding: 70px 20px;
+        font-size: 6.5rem;
+        z-index: 1000;
+    }
+
+    .text-content-pos2-header { 
+        width: 90%;
+        padding-top: 50px;
+    }
+
+    .container-principal-1 {
+        width: 45%;
+    }
+
+    .container-principal-2 {
+        width: 45%;
+    }
+
+    .banner-opiniao-especialistas {
+        border-radius: 20px;
+    }
+
+    .text-body-div-container-principal {
+        padding: 50px;
+        font-size: 1.2rem;
+    }
+
+    .footer h1 {
+        font-size: 1.6rem;
+    }
+
+}
+
+@media(min-width:1200px) {
+
+    .pos1-header h1 {
+        font-size: 7.2rem;
+    }
+
+    .pos2-header h1 {
+        font-size: 6rem;
+    }
+
+    .p-style-pos1-header {
+        font-size: 1.3rem;
+        padding: 10px 0;
+    }
+
+    .celular-gif {
+        width: 550px;
+        right: 100px;
+        top: 45%;
+    }
+
+    .pos2-header h1 {
+        font-size: 6.5rem;
+    }
+
+    .pos2-header {
+        padding: 40px 80px;
+    }
+
+    .p-close {
+        display: none;
+    }
+
+    .container-principal-1 {
+        width: 60%;
+    }
+
+    .container-principal-2 {
+        width: 35%;
+    }
+
+}
+
+@media(min-width:1350px) {
+
+    .container-principal-1 {
+        width: 68%;
+    }
+
+    .container-principal-2 {
+        width: 30%;
+    }
+
+}

@@ -1,0 +1,512 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ESTILOS ESPECIAIS */
+
+.style-color {
+    color: blue;
+}
+
+#fade {
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.hide {
+    display: none !important;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    height: 80px;
+    background: linear-gradient(140deg, #bfebba, #92c186);
+}
+
+.header .conteudo {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px 0 15px;
+}
+
+.conteudo {
+    width: 99%;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    line-height: 79px;
+}
+
+.menu_link {
+    position: relative;
+    color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.1rem;
+    padding: 20px 0;
+    transition: .3s all;
+}
+
+.menu_link::after {
+    content: " ";
+    height: 4px;
+    width: 0%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(8, 157, 1);
+    transition: .3s all;
+}
+
+.menu_link:hover::after {
+    width: 100%;
+}
+
+.menu_link:hover {
+    
+}
+
+/* BARRA DE PESQUISA */
+.search {
+    position: absolute;
+    left: 32%;
+    transform: translate(-50%);
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    width: 400px;
+    margin: 20px auto;
+    border-radius: 20px;
+    padding: 5px 10px;
+    color: #4b4b4b;
+}
+
+#searchInput {
+    padding: 8px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    width: 100%;
+}
+
+.search label {
+    height: 20px;
+}
+
+.title-header {
+    color: #034d22;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 2rem;
+    line-height: 80px;
+}
+
+.img-banner {
+    width: 100%;
+}
+
+.text-dieta-economica {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 500px;
+    position: relative;
+}
+
+.text-dieta-economica p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.2rem;
+    text-align: justify;
+    padding: 100px;
+}
+
+.bi-person-arms-up {
+    font-size: 130px;
+    position: absolute;
+    top: 50%;
+    left: 78%;
+    transform: translate(-50%, -50%);
+}
+
+.title-1 {
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: 2.3rem;
+    padding: 40px;
+}
+
+.section-principal , .section-text , .section-musculacao {
+    box-shadow: 30px 0px 80px rgba(0, 0, 0, 0.342);
+    height: 800px;
+    width: 100%;
+    background: linear-gradient(120deg, #fefffe, #ffd7d7);
+    position: relative;
+}
+
+.sec-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    padding: 30px;
+}
+
+.box-section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.content-box-section {
+    height: 250px;
+    width: 350px;
+    background-color: #fff;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: .3s all;
+    border-radius: 0;
+}
+
+.section-principal:hover .content-box-section {
+    opacity: .8;
+}
+
+.section-principal .content-box-section:hover {
+    opacity: 1;
+    transform: scale(1.1);
+    background-color: #721145;
+}
+
+.content-box-section:hover p , .content-box-section:hover h2 {
+    color: #fff;
+}
+
+.title-box-section {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1rem;
+    text-align: start;
+    padding: 4px;
+    opacity: .7;
+    text-decoration: line-through;
+}
+
+.content-box-section h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.3rem;
+    text-align: center;
+    line-height: 60px;
+}
+
+.content-box-section p {
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+.content-box-section button {
+    height: 35px;
+    width: 120px;
+    background-color: red;
+    color: #fff;
+    margin: 20px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    border-radius: 0;
+    transition: .3s all;
+}
+
+
+.content-box-section button:hover {
+    background-color: transparent;
+    border: 1px solid red;
+    color: red;
+}
+
+.modal-ver-mais {
+    height: 250px;
+    width: 550px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: -150%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    border-radius: 4px;
+    transition: 1s ease;
+}
+
+.header-modal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    border-bottom: 2px solid #ccc;
+    padding: 20px;
+}
+
+.header-modal button {
+    height: 35px;
+    width: 70px;
+    cursor: pointer;
+}
+
+.header-modal h2 {
+    font-family: "Raleway", sans-serif;
+    font-size: 1.7rem;
+}
+
+.body-modal {
+    height: auto;
+    padding: 35px;
+}
+
+.body-modal p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    text-align: justify;
+}
+
+.section-text {
+    background: linear-gradient(120deg, #fefffe, #e1ffe4);
+    position: relative;
+}
+
+.flex-row-title-banner {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.title-section-text {
+    font-family: "Raleway", sans-serif;
+    font-size: 2.5rem;
+}
+
+.img-banner-musculacao {
+    width: 500px;
+    margin-top: 30px;
+}
+
+.text-flex-row {
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    width: 780px;
+}
+
+.text-flex-row p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.4rem;
+    text-align: justify;
+}
+
+.img-eletronicos {
+    position: absolute;
+    width: 350px;
+    top: 42%;
+    transform: translate(-50%);
+    left: 300px;
+}
+
+.section-musculacao {
+    background: #fff;
+}
+
+.content-section {
+    height: 350px;
+    background-color: rgb(244, 255, 243);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.content-section {
+    font-family: "Raleway", sans-serif;
+    font-size: 1.3rem;
+    text-align: center;
+    line-height: 80px;
+}
+
+.grid-p {
+    display: grid;
+    grid-template-areas: "1 2";
+    grid-template-rows: 100px;
+}
+
+.grid-p {
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.3rem;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #333;
+    height: 550px;
+    display: flex;
+    gap: 30px;
+}
+
+.div-contato {
+    width: 40%;
+}
+
+.div-form {
+    width: 60%;
+    padding: 20px;
+}
+
+.div-form h2 {
+    color: #fff;
+    opacity: .7;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.9rem;
+    padding: 30px;
+}
+
+.div-form button {
+    height: 40px;
+    width: 200px;
+    background-color: rgb(203, 0, 0);
+    border-radius: 0;
+    border: none;
+    border-radius: none;
+    cursor: pointer;
+    margin-top: 5px;
+    color: #fff;
+    transition: .3s all;
+}
+
+.div-form button:hover {
+    background-color: rgb(165, 0, 0);
+}
+
+form {
+    position: relative;
+    border-radius: 8px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.box-form-textArea {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+.box-form {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 2px;
+}
+
+.box-form label {
+    color: #fff;
+    margin: 10px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: .7;
+    font-size: 1rem;
+}
+
+.box-form input , .box-form textarea {
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.1rem;
+    outline: none;
+    border: none;
+    border-radius: 4px;
+    background-color: #4f4f4f;
+    color: #fff;
+    padding-left: 4px;
+}
+
+.box-form input:hover , .box-form textarea:hover {
+    border: 1px solid #fff;
+}
+
+.box-form input {
+    height: 35px; 
+}
+
+.div-contato {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-contato h2 {
+    color: #fff;
+    opacity: .7;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.7rem;
+    padding: 50px;
+}
+
+.box-contato {
+    padding: 50px;
+}
+
+.box-contato p {
+    color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+.tema-p {
+    text-align: center;
+    margin-top: 40px;
+    background-color: rgb(72, 72, 72);
+    padding: 10px;
+    align-items: center;
+}
+
+.flex-column {
+    display: flex;
+    justify-content: center;
+}
+
+.box-flex-column {
+    height: 300px;
+    width: 500px;
+}
+
+hr {
+    position: absolute;
+    width: 90%;
+    margin-left: 30px;
+}

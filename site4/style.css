@@ -1,0 +1,471 @@
+/* 
+font-family: "Poppins", sans-serif;
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: bisque;
+}
+
+@media(min-width: 1280px) {
+
+    button {
+        background-color: #888;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        padding: .6rem 1.2rem;
+        cursor: pointer;
+        font-size: 1.2rem;
+        border: 5px;
+        opacity: .8;
+        transition: 0.5s;
+    }
+    
+    #open-modal {
+        background-color: blue;
+    }
+    
+    button:hover {
+        opacity: 1;
+    }
+    
+    #modal,
+    #fade {
+        transition: 0.5s;
+        opacity: 1;
+        pointer-events: all;
+    }
+    
+    #fade {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+    }
+    
+    #modal {
+        width: 500px;
+        max-width: 90%;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: #fff;
+        padding: .6rem 1.2rem;
+        border-radius: 15px;
+    }
+    
+    #modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid black;
+        margin-bottom: 1rem;
+        padding-bottom: 1rem;
+    }
+    
+    #modal-body p {
+        margin-bottom: .5rem;
+    }
+    
+    #modal.hide,
+    #fade.hide {
+        opacity: 0;
+        pointer-events: none;
+    }
+    
+    #modal.hide {
+        top: 0;
+    }
+    
+    .container {
+        background-color: #fff;
+        border-radius: 20px;
+        box-shadow: 0px 35px 50px rgba(0, 0, 0, 0.15);
+        width: 800px;
+        height: 600px;
+        margin: 10px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .container h1 {
+        font-family: "Poppins", sans-serif;
+        font-size: 2.1rem;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .container a {
+        display: flex;
+        justify-content: center;
+        margin-top: 30px;
+        font-family: "Poppins", sans-serif;
+        font-size: 1rem;
+        color: blue;
+        transition: .5s;
+    }
+    
+    .container a:hover {
+        color: darkblue;
+    }
+    
+    label {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 1.1rem;
+    }
+    
+    input {
+        height: 40px;
+        width: 300px;
+        border: none;
+        outline: none;
+        border-bottom: 1px solid black;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: .9rem;
+    }
+    
+    input:hover {
+        border-bottom: 1px solid indianred;
+    }
+    
+    .input-email {
+        width: 100%;
+    }
+    
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        margin-top: 10px;
+    }
+    
+    .form-group-flex {
+        display: flex;
+        gap: 15px;
+    }
+    
+    .bt-cadastrar {
+        background-color: indigo;
+        color: #fff;
+        font-family: "Poppins", sans-serif;
+        height: 45px;
+        width: 100%;
+        margin-top: 30px;
+        border-radius: 5px;
+    }
+    
+}
+
+@media(max-width: 500px) {
+
+button {
+    background-color: #888;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: .6rem 1.2rem;
+    cursor: pointer;
+    font-size: 1.2rem;
+    border: 5px;
+    opacity: .8;
+    transition: 0.5s;
+}
+
+#open-modal {
+    background-color: blue;
+}
+
+button:hover {
+    opacity: 1;
+}
+
+#modal,
+#fade {
+    transition: 0.5s;
+    opacity: 1;
+    pointer-events: all;
+}
+
+#fade {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#modal {
+    width: 500px;
+    max-width: 90%;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: .6rem 1.2rem;
+    border-radius: 15px;
+}
+
+#modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+}
+
+#modal-body p {
+    margin-bottom: .5rem;
+}
+
+#modal.hide,
+#fade.hide {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#modal.hide {
+    top: 0;
+}
+
+.container {
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0px 35px 50px rgba(0, 0, 0, 0.15);
+    max-width: 95%;
+    height: 600px;
+    margin: 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.1rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container a {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    color: blue;
+    transition: .5s;
+}
+
+.container a:hover {
+    color: darkblue;
+}
+
+label {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.1rem;
+}
+
+input {
+    height: 40px;
+    width: 385px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: .9rem;
+}
+
+input:hover {
+    border-bottom: 1px solid indianred;
+}
+
+.input-email {
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+.form-group-flex {
+    display: block;
+    gap: 15px;
+}
+
+.bt-cadastrar {
+    background-color: indigo;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    height: 45px;
+    width: 100%;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+}
+
+@media(min-width: 900px) {
+
+    button {
+        background-color: #888;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        padding: .6rem 1.2rem;
+        cursor: pointer;
+        font-size: 1.2rem;
+        border: 5px;
+        opacity: .8;
+        transition: 0.5s;
+    }
+    
+    #open-modal {
+        background-color: blue;
+    }
+    
+    button:hover {
+        opacity: 1;
+    }
+    
+    #modal,
+    #fade {
+        transition: 0.5s;
+        opacity: 1;
+        pointer-events: all;
+    }
+    
+    #fade {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+    }
+    
+    #modal {
+        width: 500px;
+        max-width: 90%;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: #fff;
+        padding: .6rem 1.2rem;
+        border-radius: 15px;
+    }
+    
+    #modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid black;
+        margin-bottom: 1rem;
+        padding-bottom: 1rem;
+    }
+    
+    #modal-body p {
+        margin-bottom: .5rem;
+    }
+    
+    #modal.hide,
+    #fade.hide {
+        opacity: 0;
+        pointer-events: none;
+    }
+    
+    #modal.hide {
+        top: 0;
+    }
+    
+    .container {
+        background-color: #fff;
+        border-radius: 20px;
+        box-shadow: 0px 35px 50px rgba(0, 0, 0, 0.15);
+        max-width: 95%;
+        height: 600px;
+        margin: 10px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .container h1 {
+        font-family: "Poppins", sans-serif;
+        font-size: 2.1rem;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .container a {
+        display: flex;
+        justify-content: center;
+        margin-top: 30px;
+        font-family: "Poppins", sans-serif;
+        font-size: 1rem;
+        color: blue;
+        transition: .5s;
+    }
+    
+    .container a:hover {
+        color: darkblue;
+    }
+    
+    label {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 1.1rem;
+    }
+    
+    input {
+        height: 40px;
+        width: 385px;
+        border: none;
+        outline: none;
+        border-bottom: 1px solid black;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: .9rem;
+    }
+    
+    input:hover {
+        border-bottom: 1px solid indianred;
+    }
+    
+    .input-email {
+        width: 100%;
+    }
+    
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        margin-top: 10px;
+    }
+    
+    .form-group-flex {
+        display: flex;
+        gap: 15px;
+    }
+    
+    .bt-cadastrar {
+        background-color: indigo;
+        color: #fff;
+        font-family: "Poppins", sans-serif;
+        height: 45px;
+        width: 100%;
+        margin-top: 30px;
+        border-radius: 5px;
+    }
+    
+}

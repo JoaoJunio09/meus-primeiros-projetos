@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/estilo.css">
+	<link rel="stylesheet" href="css/responsivo.css">
+    <link rel="stylesheet" href="css/responsivoCadastro.css">
+    <link rel="stylesheet" href="css/cadastro.css">
+
+    <title>JTech</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="conteudo">
+            <i class="bi title-header">JTech</i>
+            <nav class="nav" id="nav">
+                <h2>Menu</h2>
+                <ul class="menu">
+                    <li class="menu-item"><a href="../index.html" class="menu-link">Inicio</a></li>
+                    <li class="menu-item"><a href="cadastro.html" class="menu-link">Cadastro</a></li>
+                    <li class="menu-item"><a href="#" class="menu-link">Fale conosco</a></li>
+                    <li class="menu-item"><a href="#" class="menu-link">Sobre</a></li>
+                </ul>
+
+                <p>JTech - Direitos reservados</p>
+            </nav>
+            <i class="bi bi-list icon-menu" id="icon-menu"></i>
+        </div>
+    </header>
+
+    <div class="title-div-cadastro">
+        <h2>Faça seu cadastro</h2>
+        <div class="text-cadastro">
+            <p>
+                O cadastro irá te possibilitar de fazer a compra
+                dos cursos e, com sua conta navegar pelo vasto mundo
+                da Programação.
+            </p>
+        </div>
+    </div>
+
+    <div class="container">
+		<div class="img"></div>
+
+		<div class="box-form">
+			<h2>Cadastro</h2>
+
+			<form action="../cadastroDB.php" class="form" method="POST">
+				<div class="form-div">
+
+					<div class="form-group-flex">
+						<div class="form-group">
+							<label for="nome">Nome</label>
+							<input type="text" name="nome" id="nome" placeholder="digite seu nome" required>
+						</div>
+						<div class="form-group">
+							<label for="sobrenome">Sobrenome</label>
+							<input type="text" name="sobrenome" id="sobrenome" placeholder="digite seu sobrenome" required>
+						</div>
+					</div>
+					<div class="form-group group-email">
+						<label for="email">E-mail</label>
+						<input type="email" name="email" id="email" placeholder="exemplo@gmail.com" required>
+					</div>
+					<div class="form-group-flex">
+						<div class="form-group">
+							<label for="senha">Senha</label>
+							<input type="password" name="senha" id="senha" placeholder="12345678" required>
+						</div>
+						<div class="form-group">
+							<label for="conf-senha">Confirme sua Senha</label>
+							<input type="password" name="conf-senha" id="conf-senha" placeholder="12345678" required>
+						</div>
+					</div>
+
+					<small>A senha teve ter no mínimo 8 caracteres</small>
+
+					<button name="btn-cadastro">Cadastrar</button>
+
+					<hr>
+
+					<div class="box-login">
+						<h2>Entrar com</h2>
+						<div class="imgs">
+							<img src="img/gmail.png" alt="">
+							<img src="img/google.png" alt="">
+							<img src="img/facebook.png" alt="">
+						</div>
+					</div>
+
+					<a href="#">Já tenho uma conta</a>
+					
+				</div>
+			</form>
+		</div>
+	</div>
+
+    <br>
+
+</body>
+</html>
+<script src="js/scripts.js"></script>

@@ -1,0 +1,830 @@
+/*font-family: "Open Sans", sans-serif;
+font-family: "Merriweather", serif;
+font-family: "Kanit", sans-serif;
+font-family: "Bebas Neue", sans-serif;
+font-family: "Oswald", sans-serif;
+font-family: "Squada One", sans-serif;
+font-family: "Teko", sans-serif;
+font-family: "Poetsen One", sans-serif;
+font-family: "Poppins", sans-serif;
+*/
+
+@media(max-width:600px) {
+
+    * {
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+    }
+    
+    a {
+        text-decoration: none;
+    }
+    
+    img {
+        display: block;
+        max-width: 100%;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        font-family: "Poppins", sans-serif;
+    }
+
+    .header {
+        height: 70px;
+        background-color: rgb(104, 3, 204);
+        box-shadow: 2px 6px 15px rgba(0, 0, 0, 0.7);
+    }
+    
+    .header img {
+        height: 55px;
+        width: 55px;
+        margin-top: 7px;
+    }
+    
+    .header .conteudo {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .icon-h1-logo {
+        color: #ffffff;
+        line-height: 70px;
+    }
+    
+    .conteudo {
+        margin: auto;
+        width: 99%;
+    }
+    
+    .menu_item {
+        list-style: none;
+    }
+    
+    .menu_link {
+        color: #fff;
+        font-family: "Poppins", sans-serif;
+        font-size: 17pt;
+        line-height: 70px;
+        transition: .5s;
+        padding: 0px 10px 20px 0px;
+        position: relative;
+    }
+    
+    .menu_link:hover {
+        font-size: 19pt;
+        color: #000;
+    }
+    
+    .menu_link::after {
+        content: " ";
+        height: 4px;
+        width: 0%;
+        background-color: #fff;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        transition: .5s ease-in-out;
+    }
+    
+    .menu_link:hover::after {
+        width: 100%;
+    }
+    
+    .icon-menu {
+        height: 60px;
+        width: 60px;
+        margin-top: 300px;
+        cursor: pointer;
+        background-color: #fff;
+        border-radius: 50%;
+    }
+
+    .nav {
+        padding: 5px 15px;
+        position: absolute;
+        background-color: rgba(0, 0, 0, 0.8);
+        left: -100%;
+        width: 100%;
+        height: 300px;
+        top: 70px;
+        transition: .7s ease-in-out;
+    }
+
+    .mostrar {
+        left: 0%;
+    }
+
+}
+ 
+
+@media(min-width:1280px) {
+
+    * {
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+    }
+    
+    a {
+        text-decoration: none;
+    }
+    
+    img {
+        display: block;
+        max-width: 100%;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        font-family: "Poppins", sans-serif;
+    }
+
+body {
+    background: #fff;
+}    
+
+.header {
+    height: 70px;
+    background-color: rgb(104, 3, 204);
+    filter: drop-shadow(0px 0px 5px black);
+    position: sticky;
+    z-index: 1;
+    top: 0;
+}
+
+.header img {
+    height: 65px;
+    width: 65px;
+    margin-top: 2.5px;
+}
+
+.header .conteudo {
+    display: flex;
+    justify-content: space-around;
+}
+
+.conteudo {
+    margin: auto;
+    width: 99%;
+}
+
+.icon-h1-logo {
+    display: none;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu_item {
+    list-style: none;
+}
+
+.menu_link {
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: 17pt;
+    line-height: 70px;
+    transition: .5s;
+    padding: 0px 10px 20px 0px;
+    position: relative;
+}
+
+.menu_link:hover {
+    font-size: 19pt;
+    color: #000;
+    padding: 12px;
+}
+
+.menu_link::after {
+    content: " ";
+    height: 4px;
+    width: 0%;
+    background-color: #fff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: .5s ease-in-out;
+}
+
+.menu_link:hover::after {
+    width: 100%;
+}
+
+.icon-menu {
+    display: none;
+}
+
+.banner01 {
+    z-index: 0;
+    position: static;
+    width: 100%;
+    filter: drop-shadow(0px 0px 5px black);
+}
+
+/*SUB HEADER*/
+
+.box-header {
+    height: 50px;
+    background: #fff;
+    display: flex;
+    justify-content: space-around;
+}
+
+.box-header-flex-1,
+.box-header-flex-2 {
+    display: flex;
+}
+
+.box-header-flex-2 {
+    gap: 10px;
+    margin-top: 0;
+}
+
+.box-header-s {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    transition: 0.4s all;
+    border-bottom: none;
+}
+
+.box-header-s:hover {
+    border-bottom: 5px solid #6c00cb;
+}
+
+.bi-person-arms-up {
+    display: block;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.bi-building {
+    display: block;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.sub-menu-item {
+    list-style: none;
+}
+
+.sub-menu-link {
+    color: #000;
+    padding: 10px;
+    font: normal 15px Arial;
+}
+
+.button-box-header-ctr,
+.button-box-header-pla {
+    margin-top: 10px;
+    border-radius: 20px;
+    height: auto;
+    width: 130px;
+    outline: none;
+    border: none;
+    font-size: 20px;
+    font-family: "Kanit", sans-serif;
+    cursor: pointer;
+}
+
+.button-box-header-ctr {
+    background: #fba919;
+    color: #fff;
+    transition: 1s all;
+    border: none;
+}
+
+.button-box-header-ctr:hover {
+    background: white;
+    color: #000;
+    border: 1px solid black;
+}
+
+.button-box-header-pla {
+    background: #000;
+    color: #fff;
+    border: 1px solid black;
+    transition: 1s all;
+}
+
+.button-box-header-pla:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* HOVER DIV */
+
+.d-container {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    margin: 20px;
+    margin-top: 100px;
+}
+
+.card {
+	display: flex;
+    justify-content: center;
+    width: 370px;
+    height: 300px;
+    position: relative;
+    background: linear-gradient(90deg, rgb(56, 0, 226), rgb(72, 0, 255), rgb(76, 5, 208));
+    border-radius: 20px;
+    box-shadow: 0px 35px 80px rgba(0, 0, 0, 0.25);
+    transition: 0.5s;
+}
+
+.card:hover {
+	height: 490px;
+    box-shadow: 0px 35px 70px rgba(0, 0, 0, 0.10);
+}
+
+.card .img-box {
+	position: absolute;
+	top: 20px;
+	left: 125px;
+	transition: 0.5s;
+}
+
+.card:hover .img-box {
+	top: -60px;
+	scale: 0.80;
+}
+
+.card .img-box img {
+    height: 100px;
+    width: 100px;
+	object-fit: cover;
+}
+
+.card .content {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	position: absolute;
+	top: 150px;
+	width: 100%;
+	padding: 0px 30px;
+	text-align: center;
+	height: 120px;
+	overflow: hidden;
+	transition: 0.5s;
+}
+
+.card:hover .content {
+	top: 80px;
+	height: 400px;
+}
+
+.content h2 {
+    color: #fff;
+}
+
+.p-titulo{
+    margin-top: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13pt;
+    text-align: center;
+    color: #dfcfe8;
+}
+
+.content h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 14pt;
+    margin-top: 10px;
+    color: #fba919;
+}
+
+.p-content {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 13pt;
+    color: #fff;
+}
+
+.card .read-more {
+   background: linear-gradient(90deg, #3730a3, #7e22ce);
+   padding: 12px;
+   text-decoration: none;
+   border-radius: 8px;
+   width: 73%;
+   margin: 10px auto;
+   border: none;
+   cursor: pointer;
+}
+
+.content a {
+    color: #fff;
+}
+
+hr {
+    margin: 20px auto;
+    width: 80%;
+}
+
+.d2-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.d2-container h1 {
+    margin-top: 40px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.d2-container-content {
+    margin: 0 auto;
+    display: flex;
+    gap: 80px;
+}
+
+.d2-box-container {
+    height: 350px;
+    width: 550px;
+    position: relative;
+    box-shadow: 0px 30px 85px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+}
+
+.d2-02 {
+    background-image: url('../imagens/banner09.jpg');
+}
+
+.d2-01 {
+    background-image: url('https://konnet.com.br/wp-content/uploads/2024/04/a-internet-de-fibra-optica-e-boa-saiba-tudo-sobre-o-assunto.jpg');
+    background-position-x: 100px;
+    background-position-y: -100px;
+}
+
+.d2-box-container p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 26px;
+    width: 50%;
+    height: 100%;
+}
+
+.d2-box-container button {
+    height: 50px;
+    width: 150px;
+    background-color: #7e22ce;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: absolute;
+    bottom: 10px;
+    left: 60%;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.d2-box-container a {
+    color: #fff;
+}
+
+.d2-box-container button:hover {
+    background-color: #3730a3;
+}
+
+/* GRID */
+
+.d3-container {
+    display: grid;
+    gap: 30px;
+    margin: 80px 180px;
+    grid-template-areas: 
+    'd3-box-01 d3-box-02';
+}
+
+#d3-box-01 {
+    grid-area: d3-box-01;
+    height: 100%;
+}
+
+#d3-box-02 {
+    grid-area: d3-box-02;
+    height: 400px;
+    width: 300px;
+}
+
+#d3-box-02 h3 {
+    margin-left: 10px;
+    opacity: 0.7;
+}
+
+.d-a {
+    display: flex;
+    flex-direction: column;
+}
+
+#d3-box-02 a {
+    border-bottom: 1px solid black;
+    margin: 10px;
+    padding: 5px 0;
+    color: #000;
+    transition: .3s;
+}
+
+#d3-box-02 a:hover {
+    color: #5e01d7;
+}
+
+.d3-box-container-group h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif;
+    opacity: 0.7;
+}
+
+.d3-box-container-group p {
+    font-family: "Poppins", sans-serif;
+    font-size: 0.9rem;
+    text-align: justify;
+    opacity: 0.6;
+}
+
+/* BOTÃO DE REDES SOCIAIS ANIMATIVO */
+
+.footer-social {
+    margin-top: -50px;
+    margin-left: 180px;
+}
+
+.footer-social ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    position: relative;
+}
+
+.footer-social li {
+    height: 60px;
+    width: 60px;
+    background-color: #fff;
+    box-shadow: 0px 8px 25px #00000017;
+    border-radius: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: .2s;
+}
+
+.footer-social ul li:hover {
+    width: 160px;
+}
+
+.footer-social ul li span {
+    position: absolute;
+}
+
+.footer-social ul li .icon {
+    color: #ccc;
+    font-size: 1.8rem;
+    transition: .2s;
+}
+
+.footer-social ul li .text {
+    color: #fff;
+    font-size: 20px;
+    transform: scale(0);
+    transition: .2s;
+    transform-style: .1s;
+}
+
+.footer-social ul li:hover .text {
+    transform: scale(1);
+}
+
+.footer-social ul li:hover .icon {
+    transform: scale(0);
+}
+
+.footer-social ul li:before {
+    content: "";
+    position: absolute;
+    background-image: linear-gradient(45deg, var(--cor1), var(--cor2));
+    inset: 0;
+    opacity: 0;
+    border-radius: 60px;
+}
+
+.footer-social ul li:hover::before {
+    opacity: 1;
+}
+
+/* EFEITO PLANOS */
+
+.d4-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.d4-container-box {
+    height: 250px;
+    width: 565px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.d4-box-1 {
+    background-image: url('https://lh6.googleusercontent.com/proxy/Qsa4bUykLerkclWSGghZIn1JFq4qpRI7IAEJ-ai2oomc_MF2vGhCFKkBv9-24Vuzo5CmfSfYkP0frpeAes1q4YgWBNUOzjIRWvgEd0IGE_p_VUCPST2A9osn');
+    background-size: cover;
+        
+}
+
+.d4-container-box-1 {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    border-radius: 5px;
+}
+
+.d4-container-box-1 h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 1.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+.d4-container-box-2 button {
+    height: 60px;
+    width: 230px;
+    background: #0008ff;
+    color: #fff;
+    border: 5px solid #fff;
+    border-radius: 20px;
+    outline: none;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+    transition: .5s;
+}
+
+.d4-container-box-2 button:hover {
+    background: #7b00ff;
+}
+
+.d4-container-box-2 a {
+    color: #fff;
+}
+
+.d4-box-2 {
+    background-image: url('https://varejoeconsumo.com.br/wp-content/uploads/2023/03/metaverso-e-o-futuro-da-internet.jpg');
+    background-size: cover;
+    background-position-y: -40px;
+}
+
+.d4-container-box-2 {
+    border: 5spx solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-image: linear-gradient(45deg, #5900ff, #7b00ff);
+    border-radius: 5px;
+    top: 100%;
+    transition: .8s;
+}
+
+.d4-container-box:hover .d4-container-box-2 {
+    top: 0%;
+}
+
+.d5-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+    margin-bottom: 150px;
+}
+
+.d5-container-group {
+    background-image: linear-gradient(45deg, #fff, #eeeeee);
+    height: 630px;
+    width: 400px;
+    border-radius: 5px;
+    box-shadow: 5px 8px 15px rgba(0, 0, 0, 0.2);
+    transition: .5s;
+}
+
+.d5-container-group:hover {
+    box-shadow: 5px 10px 15px 10px rgba(0, 0, 0, 0.2);
+}
+
+.d5-container-group p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.1rem;
+    text-align: center;
+    margin-top: 20px;
+    font-style: oblique;
+}
+
+.d5-container-group-img {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+    position: relative;
+}
+
+.d5-container-group-img img {
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+}
+
+.d5-d-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.d5-container-group a {
+    color: #fff;
+}
+
+.d5-container-group button {
+    height: 50px;
+    width: 80%;
+    background: linear-gradient(45deg, #326cdf, #4604ee);
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: .5s;
+}
+
+
+.mais-info {
+    height: 15px;
+    width: 50px;
+    background: #ffaa00;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: .7rem;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.d-mais-info {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.d-h1-ofertas {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.h1-ofertas {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-size: 2.3rem;
+}
+
+.d5-container h1 {
+    text-align: center;
+    align-items: center;
+    font-size: 3rem;
+    margin-top: 5px;
+    color: #ff9100;
+}
+
+.h1-d5-container-group {
+    border-radius: 5px;
+    background: #1e58c5;
+    height: 140px;
+    width: 100%;
+}
+
+footer {
+    height: 400px;
+    background: #333;
+    margin-top: 50px;
+}
+
+}
